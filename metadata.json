@@ -1,0 +1,6 @@
+{
+  "name": "WordGrid",
+  "description": "A lightweight, minimalist 5-letter word puzzle game with one-tap themes and local offline progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
